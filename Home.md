@@ -2,7 +2,9 @@ This wiki details how to use each script to add new data to exploreapollo.  Some
 
 # Requirements
 Python 3
+
 Python libraries - boto3, requests
+
 ffmpeg - This is required for audio uploads, as Python's inbuilt audio functionality can fail for some wave formats.
 
 
