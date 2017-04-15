@@ -3,10 +3,12 @@ Audio and transcript data can be either uploaded from a local machine, or if the
 # Data requirements
 Note that this script skips any audio files without a transcript file of the same name, and skips and transcript files without the audio file of the same name.  The scripts require that the filenames of each file be in the format <mission>_<recorder>_<channel>_<start MET>.  This format is necessary to obtain all the information needed in the database.  For example, A11_HR1U_CH10_00000175000.txt and A11_HR1U_CH10_00000175000.wav are an acceptable pair of transcript and audio files.  Examples of both filetypes can be found under the src/A11_HR1U_CH10_AIR2GND directory.
 
-#Running
+# Running
 
 When uploading from a local machine, from the directory src/ run 
+
     python AudioUpload.py <local base folder> <S3 base folder>
+
 where <local base folder> is the base folder containing all the files to be uploaded, and <S3 base folder> is the folder under which the items will be stored in S3.  For example, under src/ is a subfolder named A11_HR1U_CH10_AIR2GND.  Running
 
     python AudioUpload.py A11_HR1U_CH10_AIR2GND test
