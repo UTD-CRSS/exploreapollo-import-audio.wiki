@@ -9,3 +9,5 @@ Exploreapollo’s storage system consists of two entities - an Amazon S3 Cloud S
 | Stories, Moments, Media Attachables | Nothing | Database entries |
 
 Each of the scripts provided execute one of three tasks, illustrated in the figure below.  First, a script may upload data to both S3 and the database, either from a local machine (1) or an external source (1a).  Second, a script may transfer data found in S3 over to the database(2).  This is necessary if some other method is used to put data in only S3.  Third, a script may upload data to just the database(3).  This is for stories, moments, and media attachments only.
+
+[[img/storage-diagram.png]]
