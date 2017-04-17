@@ -31,7 +31,8 @@ Images uploaded to the exploreapollo system are assigned a title.  Currently, th
 
 # Uploading media associations
 
-Images can also be associated with Channels or Moments that have already been uploaded.  To do this, you must supply a csv file listing all the appropriate information.  An example has been provided under src/examples/mediaAssociation.csv, part of which is shown here as a table.
+Images can also be associated with Channels or Moments that have already been uploaded.  If images need to be associated with a Channel or Moment that has not been uploaded yet, upload those first!
+To upload associations, you must supply a csv file listing all the appropriate information.  An example has been provided under src/examples/mediaAssociation.csv, part of which is shown here as a table.
 
 | media_title | attachable_type | attachable_title | met_start | met_end |
 | ----------- | --------------- | ---------------- | --------- | ------- |
