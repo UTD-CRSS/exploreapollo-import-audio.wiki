@@ -1,7 +1,7 @@
 Audio and transcript data can be either uploaded from a local machine, or if the data is already in S3, transferred to the database from S3.  These scripts first require the config file be filled out with the correct S3 and API server credentials.  
 
 # Data requirements
-Note that this script skips any audio files without a transcript file of the same name, and skips and transcript files without the audio file of the same name.  The scripts require that the filenames of each file be in the format <mission>_<recorder>_<channel>_<start MET>.  This format is necessary to obtain all the information needed in the database.  For example, A11_HR1U_CH10_00000175000.txt and A11_HR1U_CH10_00000175000.wav are an acceptable pair of transcript and audio files.  Examples of both filetypes can be found under the src/A11_HR1U_CH10_AIR2GND directory.
+Note that this script skips any audio files without a transcript file of the same name, and skips and transcript files without the audio file of the same name.  The scripts require that the filenames of each file be in the format \<mission\>\_\<recorder\>\_\<channel\>\_\<start MET\>.  This format is necessary to obtain all the information needed in the database.  For example, A11_HR1U_CH10_00000175000.txt and A11_HR1U_CH10_00000175000.wav are an acceptable pair of transcript and audio files.  Examples of both filetypes can be found under the src/A11_HR1U_CH10_AIR2GND directory.
 
 # Running
 
