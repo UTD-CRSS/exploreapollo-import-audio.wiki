@@ -13,9 +13,9 @@ where <local base folder> is the base folder containing all the files to be uplo
 
     python AudioUpload.py A11_HR1U_CH10_AIR2GND test
 
-uploads all the .wav and .txt files (that meet above Data requirements) under src/A11_HR1U_CH10_AIR2GND to S3 under the folder test.  The file A11_HR1U_CH10_AIR2GND/A11_HR1U_CH10_00000175000.txt will be located in test/A11_HR1U_CH10_00000175000.txt.  Note that any files in subfolders will also be copied - so a file A11_HR1U_CH10_AIR2GND/subfolder/A11_HR1U_CH10_0000000000.txt would end up in test/subfolder/A11_HR1U_CH10_0000000000.txt in S3.
+uploads all the .wav and .txt files (that meet above Data requirements) under src/A11_HR1U_CH10_AIR2GND to S3 under the folder test.  The file A11_HR1U_CH10_AIR2GND/A11_HR1U_CH10_00000175000.txt will be located in test/A11_HR1U_CH10_00000175000.txt.  Note that any files in subfolders will also be copied - so a file A11_HR1U_CH10_AIR2GND/subfolder/A11_HR1U_CH10_0000000000.txt would end up in test/subfolder/A11_HR1U_CH10_0000000000.txt in S3. After the files are uploaded to S3 from the local machine, they will be uploaded to the database via the API entry point specified in config.py. 
 
-When moving files from S3 to the database, from the directory src/ run 
+When moving files only from S3 to the database, from the directory src/ run 
 
     python TransferS3Data.py 
 
