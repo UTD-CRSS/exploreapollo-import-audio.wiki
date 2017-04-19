@@ -11,6 +11,8 @@ The csv file containing the data for uploading a story has the following rules:
 *  one row must be entered for the description of the **story**, to do this just specific the "Title" field in that row as "Description". and then put the story description in the "Details" field. You can leave the rest of the fields blank.    
 * The "Transcript Files" field must be supplied a Transcript file from the corresponding moment with the format <mission\>\_\<recorder\>\_\<channel\>\_\<start MET\>. All this is for is to determine the channel ID from the file name.    
 
+There is an example available in the source repository under src/examples/Splashdown.csv.
+
 # Running
 
 To run, copy the .csv file to the **same directory** as storyUpload.py and run  
