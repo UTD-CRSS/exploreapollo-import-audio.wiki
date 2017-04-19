@@ -8,7 +8,7 @@ The csv file containing the data for uploading a story has the following rules:
 *  The name of the file (minus .csv extension) is the name of the story (Splashdown.csv -> "Splashdown" story)  
 *  each row in the csv file represents a moment  
 *  csv file must contain columns "Title", "met_start", "met_end", "Transcript Files", and "Details"  
-*  one row must be entered for the description of the **story**, to do this just specific the "Title" field in that row as "Description"  
+*  one row must be entered for the description of the **story**, to do this just specific the "Title" field in that row as "Description". and then put the story description in the "Details" field. You can leave the rest of the fields blank.    
 * The "Transcript Files" field must be supplied a Transcript file from the corresponding moment with the format <mission\>\_\<recorder\>\_\<channel\>\_\<start MET\>. All this is for is to determine the channel ID from the file name.    
 
 # Running
