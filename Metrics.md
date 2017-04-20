@@ -1,4 +1,7 @@
-Metrics data (in json format - described in Data section below) can be either uploaded from a local machine, or if the data is already in S3, transferred to the database from S3. These scripts first require the config file be filled out with the correct S3 and API server credentials.
+Metrics data (in json format - described in Data section below) can be either uploaded from a local machine, or if the data is already in S3, transferred to the database from S3. These scripts first require the config file be filled out with the correct S3 and API server credentials.  
+
+**The api server will automatically not accept duplicate metric items**. So say you upload all metric .json files from S3 one day, and then at a later date add 3 more, then run the entire script again. The script will attempt to upload even those metric files you have already uploaded, and you will see a lot of "ERROR - Metric.." prints. You can ignore these. It is just the api rejecting the ones that have already been uploaded  
+
 # Data Requirements
  The scripts require that the filenames of each file be in the format \<mission\>\_\<recorder\>\_\<channel\>\_\<start MET\>. This format is necessary to obtain all the information needed in the database. For example, A11_HR1U_CH10_00000175000.json is a valid metrics json name.  
 
